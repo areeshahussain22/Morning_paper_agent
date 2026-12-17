@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic research feed</title><link>https://example.org/research</link><description>Synthetic test fixture</description>
+<item><title>Quantum computing error rates fall in new superconducting chip</title><link>https://example.org/research/r4</link><description>Engineers reported lower error rates in a superconducting chip, which they said could help quantum computing reach useful scale. The chip has 24 qubits.</description><pubDate>Wed, 12 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Quantum computing start-up demonstrates 12-qubit chemistry simulation</title><link>https://example.org/research/r3</link><description>A start-up used a 12-qubit device to simulate a small molecule, an early step for quantum computing in chemistry. Results matched classical calculations.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

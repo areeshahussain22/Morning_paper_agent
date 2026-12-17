@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic science feed</title><link>https://example.org/science</link><description>Synthetic test fixture</description>
+<item><title>Offshore wind farm begins supplying renewable energy to grid</title><link>https://example.org/science/s7</link><description>An offshore wind farm with 60 turbines began supplying renewable energy to the national grid. It is expected to power 400,000 homes.</description><pubDate>Wed, 12 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Renewable energy output tops coal for first time in monthly data</title><link>https://example.org/science/s5</link><description>Wind and solar generated more electricity than coal for the first time in one month, according to a grid analysis. Analysts said the renewable energy build-out is accelerating.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

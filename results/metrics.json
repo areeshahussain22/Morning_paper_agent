@@ -1,0 +1,67 @@
+{
+  "claims": [
+    {
+      "title": "Open-weight AI model brings 3B-parameter reasoning to laptops",
+      "link_matches_feed": true,
+      "title_matches": true,
+      "summary_sentences_in_source": true,
+      "numbers_in_source": true,
+      "ok": true
+    },
+    {
+      "title": "Analysts question AI valuations as spending climbs",
+      "link_matches_feed": true,
+      "title_matches": true,
+      "summary_sentences_in_source": true,
+      "numbers_in_source": true,
+      "ok": true
+    },
+    {
+      "title": "Quantum computing milestone: error-corrected qubits stay stable",
+      "link_matches_feed": true,
+      "title_matches": true,
+      "summary_sentences_in_source": true,
+      "numbers_in_source": true,
+      "ok": true
+    },
+    {
+      "title": "Energy firms expand grid storage as climate targets tighten",
+      "link_matches_feed": true,
+      "title_matches": true,
+      "summary_sentences_in_source": true,
+      "numbers_in_source": true,
+      "ok": true
+    },
+    {
+      "title": "Another AI stock rally raises bubble worries",
+      "link_matches_feed": true,
+      "title_matches": true,
+      "summary_sentences_in_source": true,
+      "numbers_in_source": true,
+      "ok": true
+    }
+  ],
+  "claims_ok": 5,
+  "run_fallback": {
+    "tool_calls": 14,
+    "llm_calls": 0,
+    "wall_s": 0.049
+  },
+  "run_with_llm_double": {
+    "tool_calls": 14,
+    "llm_calls": 8,
+    "approx_input_tokens": 941,
+    "approx_output_tokens": 231,
+    "wall_s": 0.061,
+    "note": "LLM latency NOT included (double is instant); live latency ~ calls x API round trip"
+  },
+  "duplicate_records": 0,
+  "duplicate_detail": {
+    "editions_same_run": 0,
+    "items_dup": 0,
+    "history_dup": 0,
+    "feedback_current_dup": 0,
+    "articles_dup_url": 0
+  },
+  "retried_events": 7
+}

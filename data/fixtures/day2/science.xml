@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic science feed</title><link>https://example.org/science</link><description>Synthetic test fixture</description>
+<item><title>Renewable energy output tops coal for first time in monthly data</title><link>https://example.org/science/s5</link><description>Wind and solar generated more electricity than coal for the first time in one month, according to a grid analysis. Analysts said the renewable energy build-out is accelerating.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Heatwave breaks climate records in southern region</title><link>https://example.org/science/s6</link><description>Temperatures reached 44 degrees in the southern region, setting new records. Officials linked the event to a warming climate.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Glacier melt accelerates, new satellite study finds</title><link>https://example.org/science/s1</link><description>A satellite study found glaciers lost 12 billion tonnes of ice last year as the climate warms. Researchers said the loss was faster than the previous decade&#x27;s average.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

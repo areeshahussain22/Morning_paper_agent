@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic research feed</title><link>https://example.org/research</link><description>Synthetic test fixture</description>
+<item><title>Quantum computing start-up demonstrates 12-qubit chemistry simulation</title><link>https://example.org/research/r3</link><description>A start-up used a 12-qubit device to simulate a small molecule, an early step for quantum computing in chemistry. Results matched classical calculations.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Quantum computing milestone: error-corrected qubits stay stable</title><link>https://example.org/research/r1</link><description>Physicists reported error-corrected qubits that stayed stable for 10 minutes, a milestone for quantum computing. The result has not yet been peer reviewed.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

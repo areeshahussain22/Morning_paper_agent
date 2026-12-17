@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic world feed</title><link>https://example.org/world</link><description>Synthetic test fixture</description>
+<item><title>Summit ends with agreement on ocean protection</title><link>https://example.org/world/w1</link><description>Delegates agreed to protect 30 percent of the oceans by 2030, saying the deal would help address climate change. Several countries said enforcement remains unclear.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Election results announced in regional vote</title><link>https://example.org/world/w2</link><description>Officials announced results from the regional vote on Sunday evening.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Football league announces new season schedule</title><link>https://example.org/world/w3</link><description>The league confirmed the new season will start in August with 20 clubs. Fixtures will be released next month.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic research feed</title><link>https://example.org/research</link><description>Synthetic test fixture</description>
+<item><title>Quantum computing milestone: error-corrected qubits stay stable</title><link>https://example.org/research/r1</link><description>Physicists reported error-corrected qubits that stayed stable for 10 minutes, a milestone for quantum computing. The result has not yet been peer reviewed.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Quantum computing roadmap targets 1,000 logical qubits</title><link>https://example.org/research/r2</link><description>A hardware company published a roadmap aiming for 1,000 logical qubits by 2030. Independent experts said the timeline is ambitious.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

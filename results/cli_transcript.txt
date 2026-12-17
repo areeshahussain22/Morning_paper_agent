@@ -1,0 +1,163 @@
+$ [pid 287] python cli.py user create alice --name Alice (student)
+created
+
+$ [pid 288] python cli.py pref set alice interest ai
+created
+
+$ [pid 289] python cli.py pref set alice interest climate
+created
+
+$ [pid 290] python cli.py pref set alice interest quantum computing
+created
+
+$ [pid 291] python cli.py pref set alice source_boost science
+created
+
+$ [pid 292] python cli.py edition alice --date 2025-03-10
+
+=== Morning Paper 2025-03-10  (edition #1 rev 1, memory=on) ===
+
+1. Another AI stock rally raises bubble worries   [business, score 4.0, id 18e349209925]
+   Shares of AI-related firms rose for a fifth session, prompting fresh bubble worries. Traders said volumes were unusually high.
+   link: https://example.org/business/b5   (summary: extractive)
+
+2. Analysts question AI valuations as spending climbs   [business, score 4.0, id 1a00d0e6b51a]
+   Several analysts warned that AI company valuations may be running ahead of revenue. Spending on AI infrastructure is expected to reach 200 billion dollars this year.
+   link: https://example.org/business/b4   (summary: extractive)
+
+3. Open-weight AI model brings 3B-parameter reasoning to laptops   [tech, score 4.0, id 5430208616d0]
+   A research lab released an open-weight AI model with 3 billion parameters designed to run on laptops. The lab said the model will be updated monthly.
+   link: https://example.org/tech/t1   (summary: extractive)
+
+4. Quantum computing milestone: error-corrected qubits stay stable   [research, score 4.0, id 57396c1badbc]
+   Physicists reported error-corrected qubits that stayed stable for 10 minutes, a milestone for quantum computing. The result has not yet been peer reviewed.
+   link: https://example.org/research/r1   (summary: extractive)
+
+5. Startup launches AI newsletter tool for small teams   [tech, score 4.0, id b9f0e9e3dbd7]
+   A startup launched an AI-powered newsletter tool aimed at small teams. The tool costs 12 dollars per month.
+   link: https://example.org/tech/t3   (summary: extractive)
+   WARNING: instruction-like text in source was ignored
+
+6. Energy firms expand grid storage as climate targets tighten   [business, score 4.0, id c7e5f3c6a18e]
+   Utilities announced 5 new battery storage projects to support climate targets. Analysts expect storage capacity to double by 2028.
+   link: https://example.org/business/b2   (summary: extractive)
+
+exported view: /home/claude/morning_paper_agent/outputs/alice/2025-03-10_rev1.md
+
+run run-0626c97e: tool_calls=14 llm_calls=0 elapsed=0.079s
+
+$ [pid 293] python cli.py feedback alice 18e349209925 down --note too much AI hype
+recorded - recorded
+
+$ [pid 294] python cli.py feedback alice 1a00d0e6b51a down --note too much AI hype
+recorded - 2 approval request(s) created
+
+$ [pid 295] python cli.py feedback alice 18e349209925 down
+duplicate - same rating already recorded
+
+$ [pid 296] python cli.py approvals alice
+[5] interest ai -> 0.5  (repeated dislikes on 'ai' items; lower its weight?)
+[6] source_block business -> 1.0  (you disliked several items from 'business')
+
+$ [pid 297] python cli.py approve alice 5 --yes
+approved
+
+$ [pid 298] python cli.py approve alice 6 --no
+rejected
+
+$ [pid 299] python cli.py pref set alice interest renewable energy --reason interest shifted
+created
+
+$ [pid 300] python cli.py pref remove alice interest climate
+removed
+
+$ [pid 301] python cli.py pref history alice
+1 interest ai 1.0 v1 superseded user 2026-10-28T21:58:06+00:00
+2 interest climate 1.0 v1 superseded user 2026-10-28T21:58:06+00:00
+3 interest quantum computing 1.0 v1 current user 2026-10-28T21:58:06+00:00
+4 source_boost science 1.0 v1 current user 2026-10-28T21:58:06+00:00
+5 interest ai 0.5 v2 current agent_proposal 2026-10-28T21:58:06+00:00
+6 source_block business 1.0 v1 rejected agent_proposal 2026-10-28T21:58:06+00:00
+7 interest renewable energy 1.0 v1 current user 2026-10-28T21:58:07+00:00
+
+$ [pid 302] python cli.py status alice --date 2025-03-11
+
+== STATE for alice (2025-03-11) ==
+Preferences (current):
+  [5] interest     ai                     weight=0.5 v2 (agent_proposal)
+  [3] interest     quantum computing      weight=1.0 v1 (user)
+  [7] interest     renewable energy       weight=1.0 v1 (user)
+  [4] source_boost science                weight=1.0 v1 (user)
+Approval required: none
+Supporting evidence:
+  - 4 current preference(s); history rows: 7
+  - 2 current feedback record(s)
+  - 1 edition revision(s) stored
+  - latest edition #1 (2025-03-10 rev 1, memory=on, run run-0626c97e)
+RECOMMENDED NEXT ACTION: Generate the edition for 2025-03-11.
+  why: No current edition exists for this date.
+
+$ [pid 303] python cli.py edition alice --date 2025-03-11
+
+=== Morning Paper 2025-03-11  (edition #2 rev 1, memory=on) ===
+
+1. Renewable energy output tops coal for first time in monthly data   [science, score 4.5, id 5682faaf65c7]
+   Wind and solar generated more electricity than coal for the first time in one month, according to a grid analysis. Analysts said the renewable energy build-out is accelerating.
+   link: https://example.org/science/s5   (summary: extractive)
+
+2. Quantum computing start-up demonstrates 12-qubit chemistry simulation   [research, score 4.0, id a4a41cc30345]
+   A start-up used a 12-qubit device to simulate a small molecule, an early step for quantum computing in chemistry. Results matched classical calculations.
+   link: https://example.org/research/r3   (summary: extractive)
+
+3. Solar installer expands as renewable energy demand grows   [business, score 3.2, id 4cb5e509d1a0]
+   A solar installer plans to hire 300 staff as demand for renewable energy grows. Orders rose 25 percent in the last quarter.
+   link: https://example.org/business/b7   (summary: extractive)
+
+4. Quantum computing roadmap targets 1,000 logical qubits   [research, score 2.5, id 58d7e8b9f476]
+   A hardware company published a roadmap aiming for 1,000 logical qubits by 2030. Independent experts said the timeline is ambitious.
+   link: https://example.org/research/r2   (summary: extractive)
+
+5. New AI safety evaluation toolkit released for developers   [tech, score 1.7, id 0b502ac0f1c6]
+   A university group released an open toolkit for evaluating AI systems, covering 12 safety tests. Developers can run it locally.
+   link: https://example.org/tech/t6   (summary: extractive)
+
+6. Laptop makers add on-device AI features   [tech, score 1.7, id b89a7eb84f98]
+   Several laptop makers announced on-device AI features, including offline transcription. Prices start at 900 dollars.
+   link: https://example.org/tech/t7   (summary: extractive)
+
+exported view: /home/claude/morning_paper_agent/outputs/alice/2025-03-11_rev1.md
+
+run run-79511990: tool_calls=11 llm_calls=0 elapsed=0.06s
+
+$ [pid 304] python cli.py edition alice --date 2025-03-12
+
+=== Morning Paper 2025-03-12  (edition #3 rev 1, memory=on) ===
+
+1. Offshore wind farm begins supplying renewable energy to grid   [science, score 4.5, id 1342eb8b483b]
+   An offshore wind farm with 60 turbines began supplying renewable energy to the national grid. It is expected to power 400,000 homes.
+   link: https://example.org/science/s7   (summary: extractive)
+
+2. Quantum computing error rates fall in new superconducting chip   [research, score 4.0, id 310cf4bb8097]
+   Engineers reported lower error rates in a superconducting chip, which they said could help quantum computing reach useful scale. The chip has 24 qubits.
+   link: https://example.org/research/r4   (summary: extractive)
+
+3. Open-source AI assistant adds long-term memory feature   [tech, score 1.7, id 760d5c6a5642]
+   An open-source AI assistant added a long-term memory feature that stores user preferences locally. The maintainers said the feature is off by default.
+   link: https://example.org/tech/t8   (summary: extractive)
+
+4. Rumoured AI chip delay   [tech, score 0.5333, id ac8585a9caa6]
+   Not enough text in the feed item to summarise reliably. Open the source link.
+   link: https://example.org/tech/t5   (summary: insufficient)
+   WARNING: insufficient evidence
+
+5. Analysts again question AI spending plans   [business, score 0.4, id 0d8c0b73ea55]
+   Analysts repeated warnings about AI spending plans at several large firms. One bank cut its AI revenue forecast by 10 percent.
+   link: https://example.org/business/b6   (summary: extractive)
+
+6. Retailer adopts AI forecasting to cut food waste   [business, score 0.2333, id 9a26338cc274]
+   A supermarket chain said AI forecasting reduced unsold fresh food by 8 percent in a pilot across 50 stores. The system will roll out nationally next year.
+   link: https://example.org/business/b1   (summary: extractive)
+
+exported view: /home/claude/morning_paper_agent/outputs/alice/2025-03-12_rev1.md
+
+run run-b26efd7c: tool_calls=11 llm_calls=0 elapsed=0.055s

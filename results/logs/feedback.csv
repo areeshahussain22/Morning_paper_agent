@@ -1,0 +1,4 @@
+feedback_id,user_id,article_id,edition_id,rating,note,terms_json,status,idem_key,ts
+1,alice,18e349209925,1,-1,too much AI hype,"[""ai"", ""src:business""]",current,c227f8f0775f6d56a3f9c7f3b76c0f7fabd328a9,2026-10-28T21:58:06+00:00
+2,alice,1a00d0e6b51a,1,-1,too much AI hype,"[""ai"", ""src:business""]",current,e0003d5651fce23fa2b1b0b83395eae3526699e6,2026-10-28T21:58:06+00:00
+3,alice,5682faaf65c7,9,1,,"[""renewable energy"", ""src:science""]",current,79bb5e561862505f952bcea5c96c6c2884fcf345,2026-10-28T21:58:08+00:00

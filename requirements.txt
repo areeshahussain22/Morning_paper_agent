@@ -1,0 +1,2 @@
+# No third-party runtime dependencies (standard library only).
+# Tested with: Python 3.12.3, SQLite 3.45.1 (Linux). Python >= 3.9 should work (not tested).

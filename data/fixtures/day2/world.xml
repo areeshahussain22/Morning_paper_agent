@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic world feed</title><link>https://example.org/world</link><description>Synthetic test fixture</description>
+<item><title>Port strike enters second week</title><link>https://example.org/world/w4</link><description>Dockworkers extended the strike into a second week.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Cup final tickets sell out in minutes</title><link>https://example.org/world/w5</link><description>Football fans queued online as tickets for the cup final sold out in under 10 minutes.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

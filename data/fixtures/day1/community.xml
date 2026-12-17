@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic community feed</title><link>https://example.org/community</link><description>Synthetic test fixture</description>
+<item><title>Show: a tiny AI agent framework in 200 lines</title><link>https://example.org/community/c1</link><description>An open-source developer released a minimal AI agent framework in about 200 lines of Python. It supports tool calling and simple memory.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Crypto token giveaway scam spreads on social media</title><link>https://example.org/community/c2</link><description>Researchers warned of a crypto giveaway scam that has defrauded users of about 2 million dollars.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Ten pasta recipes for busy weeknights</title><link>https://example.org/community/c3</link><description>A cook shared ten quick pasta recipes for weeknights. Most take under 30 minutes.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

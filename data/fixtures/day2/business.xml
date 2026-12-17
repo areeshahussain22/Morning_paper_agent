@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic business feed</title><link>https://example.org/business</link><description>Synthetic test fixture</description>
+<item><title>Analysts again question AI spending plans</title><link>https://example.org/business/b6</link><description>Analysts repeated warnings about AI spending plans at several large firms. One bank cut its AI revenue forecast by 10 percent.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Solar installer expands as renewable energy demand grows</title><link>https://example.org/business/b7</link><description>A solar installer plans to hire 300 staff as demand for renewable energy grows. Orders rose 25 percent in the last quarter.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Analysts question AI valuations as spending climbs</title><link>https://example.org/business/b4</link><description>Several analysts warned that AI company valuations may be running ahead of revenue. Spending on AI infrastructure is expected to reach 200 billion dollars this year.</description><pubDate>Mon, 10 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

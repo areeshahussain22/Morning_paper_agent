@@ -1,0 +1,19 @@
+pref_id,user_id,kind,value,weight,status,origin,version,reason,created_at,superseded_at
+1,alice,interest,ai,1.0,superseded,user,1,user edit,2026-10-28T21:58:06+00:00,2026-10-28T21:58:07+00:00
+2,alice,interest,climate,1.0,superseded,user,1,user edit [removed by user],2026-10-28T21:58:06+00:00,2026-10-28T21:58:07+00:00
+3,alice,interest,quantum computing,1.0,current,user,1,user edit,2026-10-28T21:58:06+00:00,
+4,alice,source_boost,science,1.0,current,user,1,user edit,2026-10-28T21:58:06+00:00,
+5,alice,interest,ai,0.5,current,agent_proposal,2,repeated dislikes on 'ai' items; lower its weight?,2026-10-28T21:58:06+00:00,
+6,alice,source_block,business,1.0,rejected,agent_proposal,1,you disliked several items from 'business',2026-10-28T21:58:06+00:00,2026-10-28T21:58:07+00:00
+7,alice,interest,renewable energy,1.0,current,user,1,interest shifted,2026-10-28T21:58:07+00:00,
+8,bob,interest,football,1.0,current,user,1,,2026-10-28T21:58:08+00:00,
+9,bob,interest,cooking,1.0,current,user,1,,2026-10-28T21:58:08+00:00,
+10,dana,interest,ai chip,1.0,current,user,1,,2026-10-28T21:58:08+00:00,
+11,dana,interest,glacier,1.0,current,user,1,,2026-10-28T21:58:08+00:00,
+12,dana,interest,dark matter,1.0,current,user,1,,2026-10-28T21:58:08+00:00,
+13,erin,interest,ai,1.0,current,user,1,,2026-10-28T21:58:08+00:00,
+14,gina,interest,ai,1.0,current,user,1,,2026-10-28T21:58:08+00:00,
+15,carol,interest,newsletter,1.0,current,user,1,,2026-10-28T21:58:08+00:00,
+16,alice,interest,space,1.0,superseded,user,1,new curiosity [removed by user],2026-10-28T21:58:08+00:00,2026-10-28T21:58:09+00:00
+17,alice,source_block,business,1.0,pending_approval,agent_proposal,1,you disliked several items from 'business',2026-10-28T21:58:09+00:00,
+18,hana,interest,ai,1.0,current,user,1,,2026-10-28T21:58:09+00:00,

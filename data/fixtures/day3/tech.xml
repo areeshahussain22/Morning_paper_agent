@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic tech feed</title><link>https://example.org/tech</link><description>Synthetic test fixture</description>
+<item><title>Open-source AI assistant adds long-term memory feature</title><link>https://example.org/tech/t8</link><description>An open-source AI assistant added a long-term memory feature that stores user preferences locally. The maintainers said the feature is off by default.</description><pubDate>Wed, 12 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>New AI safety evaluation toolkit released for developers</title><link>https://example.org/tech/t6</link><description>A university group released an open toolkit for evaluating AI systems, covering 12 safety tests. Developers can run it locally.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>

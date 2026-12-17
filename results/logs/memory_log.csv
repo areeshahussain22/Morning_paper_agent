@@ -1,0 +1,102 @@
+log_id,run_id,user_id,op,store,detail,ts
+1,,alice,write,users,created,2026-10-28T21:58:05+00:00
+2,,alice,write,preferences,interest:ai w=1.0 v1 current,2026-10-28T21:58:06+00:00
+3,,alice,write,preferences,interest:climate w=1.0 v1 current,2026-10-28T21:58:06+00:00
+4,,alice,write,preferences,interest:quantum computing w=1.0 v1 current,2026-10-28T21:58:06+00:00
+5,,alice,write,preferences,source_boost:science w=1.0 v1 current,2026-10-28T21:58:06+00:00
+6,run-0626c97e,alice,read,preferences,n=4,2026-10-28T21:58:06+00:00
+7,run-0626c97e,alice,read,affinity,n=0,2026-10-28T21:58:06+00:00
+8,run-0626c97e,alice,read,reading_history,n=0,2026-10-28T21:58:06+00:00
+9,run-0626c97e,alice,read,source_yield,n=0,2026-10-28T21:58:06+00:00
+10,run-0626c97e,alice,write,editions,edition 1 rev 1 items=6,2026-10-28T21:58:06+00:00
+11,,alice,write,feedback,18e349209925 rating=-1,2026-10-28T21:58:06+00:00
+12,,alice,write,affinity,recomputed 2 terms,2026-10-28T21:58:06+00:00
+13,,alice,write,feedback,1a00d0e6b51a rating=-1,2026-10-28T21:58:06+00:00
+14,,alice,write,affinity,recomputed 2 terms,2026-10-28T21:58:06+00:00
+15,,alice,write,preferences,interest:ai w=0.5 v2 pending_approval,2026-10-28T21:58:06+00:00
+16,,alice,write,preferences,source_block:business w=1.0 v1 pending_approval,2026-10-28T21:58:06+00:00
+17,,alice,skip,feedback,duplicate feedback ignored,2026-10-28T21:58:07+00:00
+18,,alice,write,preferences,approved proposal 5 -> v2,2026-10-28T21:58:07+00:00
+19,,alice,write,preferences,rejected proposal 6,2026-10-28T21:58:07+00:00
+20,,alice,write,preferences,interest:renewable energy w=1.0 v1 current,2026-10-28T21:58:07+00:00
+21,,alice,write,preferences,removed interest:climate,2026-10-28T21:58:07+00:00
+22,run-79511990,alice,read,preferences,n=4,2026-10-28T21:58:08+00:00
+23,run-79511990,alice,read,affinity,n=2,2026-10-28T21:58:08+00:00
+24,run-79511990,alice,read,reading_history,n=6,2026-10-28T21:58:08+00:00
+25,run-79511990,alice,read,source_yield,n=4,2026-10-28T21:58:08+00:00
+26,run-79511990,alice,write,editions,edition 2 rev 1 items=6,2026-10-28T21:58:08+00:00
+27,run-b26efd7c,alice,read,preferences,n=4,2026-10-28T21:58:08+00:00
+28,run-b26efd7c,alice,read,affinity,n=2,2026-10-28T21:58:08+00:00
+29,run-b26efd7c,alice,read,reading_history,n=12,2026-10-28T21:58:08+00:00
+30,run-b26efd7c,alice,read,source_yield,n=6,2026-10-28T21:58:08+00:00
+31,run-b26efd7c,alice,write,editions,edition 3 rev 1 items=6,2026-10-28T21:58:08+00:00
+32,,bob,write,users,created,2026-10-28T21:58:08+00:00
+33,,bob,write,preferences,interest:football w=1.0 v1 current,2026-10-28T21:58:08+00:00
+34,,bob,write,preferences,interest:cooking w=1.0 v1 current,2026-10-28T21:58:08+00:00
+35,run-fc0b0fb6,bob,read,preferences,n=2,2026-10-28T21:58:08+00:00
+36,run-fc0b0fb6,bob,read,affinity,n=0,2026-10-28T21:58:08+00:00
+37,run-fc0b0fb6,bob,read,reading_history,n=0,2026-10-28T21:58:08+00:00
+38,run-fc0b0fb6,bob,read,source_yield,n=0,2026-10-28T21:58:08+00:00
+39,run-fc0b0fb6,bob,write,editions,edition 4 rev 1 items=1,2026-10-28T21:58:08+00:00
+40,,bob,read,affinity,n=0,2026-10-28T21:58:08+00:00
+41,,dana,write,users,created,2026-10-28T21:58:08+00:00
+42,,dana,write,preferences,interest:ai chip w=1.0 v1 current,2026-10-28T21:58:08+00:00
+43,,dana,write,preferences,interest:glacier w=1.0 v1 current,2026-10-28T21:58:08+00:00
+44,,dana,write,preferences,interest:dark matter w=1.0 v1 current,2026-10-28T21:58:08+00:00
+45,run-a1787794,dana,read,preferences,n=3,2026-10-28T21:58:08+00:00
+46,run-a1787794,dana,read,affinity,n=0,2026-10-28T21:58:08+00:00
+47,run-a1787794,dana,read,reading_history,n=0,2026-10-28T21:58:08+00:00
+48,run-a1787794,dana,read,source_yield,n=0,2026-10-28T21:58:08+00:00
+49,run-a1787794,dana,write,editions,edition 5 rev 1 items=3,2026-10-28T21:58:08+00:00
+50,,erin,write,users,created,2026-10-28T21:58:08+00:00
+51,,erin,write,preferences,interest:ai w=1.0 v1 current,2026-10-28T21:58:08+00:00
+52,run-erin-1,erin,read,preferences,n=1,2026-10-28T21:58:08+00:00
+53,run-erin-1,erin,read,affinity,n=0,2026-10-28T21:58:08+00:00
+54,run-erin-1,erin,read,reading_history,n=0,2026-10-28T21:58:08+00:00
+55,run-erin-1,erin,read,source_yield,n=0,2026-10-28T21:58:08+00:00
+56,run-erin-1,erin,write,checkpoints,run run-erin-1 failed: summarize_article failed after 3 attempts: simulated failure of summarize_article,2026-10-28T21:58:08+00:00
+57,,erin,read,checkpoints,run-erin-1 step=failed status=failed,2026-10-28T21:58:08+00:00
+58,run-erin-1,erin,read,checkpoints,run-erin-1 step=failed status=failed,2026-10-28T21:58:08+00:00
+59,run-erin-1,erin,read,checkpoints,run-erin-1 step=failed status=failed,2026-10-28T21:58:08+00:00
+60,run-erin-1,erin,read,preferences,n=1,2026-10-28T21:58:08+00:00
+61,run-erin-1,erin,read,affinity,n=0,2026-10-28T21:58:08+00:00
+62,run-erin-1,erin,read,reading_history,n=0,2026-10-28T21:58:08+00:00
+63,run-erin-1,erin,read,source_yield,n=0,2026-10-28T21:58:08+00:00
+64,run-erin-1,erin,write,editions,edition 6 rev 1 items=6,2026-10-28T21:58:08+00:00
+65,run-erin-1,erin,read,checkpoints,run-erin-1 step=done status=done,2026-10-28T21:58:08+00:00
+66,run-erin-1,erin,read,checkpoints,run-erin-1 step=done status=done,2026-10-28T21:58:08+00:00
+67,run-d498cb1c,erin,read,editions,idempotent hit: edition 6 already current,2026-10-28T21:58:08+00:00
+68,,gina,write,users,created,2026-10-28T21:58:08+00:00
+69,,gina,write,preferences,interest:ai w=1.0 v1 current,2026-10-28T21:58:08+00:00
+70,run-c89755d9,gina,read,preferences,n=1,2026-10-28T21:58:08+00:00
+71,run-c89755d9,gina,read,affinity,n=0,2026-10-28T21:58:08+00:00
+72,run-c89755d9,gina,read,reading_history,n=0,2026-10-28T21:58:08+00:00
+73,run-c89755d9,gina,read,source_yield,n=0,2026-10-28T21:58:08+00:00
+74,run-c89755d9,gina,write,editions,edition 7 rev 1 items=6,2026-10-28T21:58:08+00:00
+75,,carol,write,users,created,2026-10-28T21:58:08+00:00
+76,,carol,write,preferences,interest:newsletter w=1.0 v1 current,2026-10-28T21:58:08+00:00
+77,run-51924e6b,carol,read,preferences,n=1,2026-10-28T21:58:08+00:00
+78,run-51924e6b,carol,read,affinity,n=0,2026-10-28T21:58:08+00:00
+79,run-51924e6b,carol,read,reading_history,n=0,2026-10-28T21:58:08+00:00
+80,run-51924e6b,carol,read,source_yield,n=0,2026-10-28T21:58:08+00:00
+81,run-51924e6b,carol,write,editions,edition 8 rev 1 items=1,2026-10-28T21:58:08+00:00
+82,run-0dca7e9b,alice,read,editions,idempotent hit: edition 2 already current,2026-10-28T21:58:08+00:00
+83,,alice,write,preferences,interest:space w=1.0 v1 current,2026-10-28T21:58:08+00:00
+84,run-eb51f818,alice,read,preferences,n=5,2026-10-28T21:58:08+00:00
+85,run-eb51f818,alice,read,affinity,n=2,2026-10-28T21:58:08+00:00
+86,run-eb51f818,alice,read,reading_history,n=6,2026-10-28T21:58:08+00:00
+87,run-eb51f818,alice,read,source_yield,n=6,2026-10-28T21:58:08+00:00
+88,run-eb51f818,alice,write,editions,edition 9 rev 2 items=6,2026-10-28T21:58:08+00:00
+89,,alice,write,feedback,5682faaf65c7 rating=1,2026-10-28T21:58:08+00:00
+90,,alice,write,affinity,recomputed 4 terms,2026-10-28T21:58:08+00:00
+91,,alice,write,preferences,source_block:business w=1.0 v1 pending_approval,2026-10-28T21:58:09+00:00
+92,,alice,skip,feedback,duplicate feedback ignored,2026-10-28T21:58:09+00:00
+93,,alice,skip,feedback,duplicate feedback ignored,2026-10-28T21:58:09+00:00
+94,,alice,write,preferences,removed interest:space,2026-10-28T21:58:09+00:00
+95,,hana,write,users,created,2026-10-28T21:58:09+00:00
+96,,hana,write,preferences,interest:ai w=1.0 v1 current,2026-10-28T21:58:09+00:00
+97,run-e386b3c8,hana,read,preferences,n=1,2026-10-28T21:58:09+00:00
+98,run-e386b3c8,hana,read,affinity,n=0,2026-10-28T21:58:09+00:00
+99,run-e386b3c8,hana,read,reading_history,n=0,2026-10-28T21:58:09+00:00
+100,run-e386b3c8,hana,read,source_yield,n=0,2026-10-28T21:58:09+00:00
+101,run-e386b3c8,hana,write,editions,edition 10 rev 1 items=6,2026-10-28T21:58:09+00:00

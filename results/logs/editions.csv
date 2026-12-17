@@ -1,0 +1,11 @@
+edition_id,user_id,edition_date,revision,status,prefs_fingerprint,memory_mode,run_id,notes_json,created_at
+1,alice,2025-03-10,1,current,544033fd151a,on,run-0626c97e,[],2026-10-28T21:58:06+00:00
+2,alice,2025-03-11,1,superseded,a8b1dfe98b94,on,run-79511990,[],2026-10-28T21:58:08+00:00
+3,alice,2025-03-12,1,current,a8b1dfe98b94,on,run-b26efd7c,[],2026-10-28T21:58:08+00:00
+4,bob,2025-03-10,1,current,c3430f82c5f3,on,run-fc0b0fb6,"[""No fresh, relevant coverage found for 'cooking' today (uncertain: not padded with unrelated items).""]",2026-10-28T21:58:08+00:00
+5,dana,2025-03-10,1,current,dc37f1b0dd38,on,run-a1787794,"[""No fresh, relevant coverage found for 'dark matter' today (uncertain: not padded with unrelated items).""]",2026-10-28T21:58:08+00:00
+6,erin,2025-03-10,1,current,54788e738433,on,run-erin-1,[],2026-10-28T21:58:08+00:00
+7,gina,2025-03-10,1,current,54788e738433,on,run-c89755d9,[],2026-10-28T21:58:08+00:00
+8,carol,2025-03-10,1,current,48feaf153062,on,run-51924e6b,[],2026-10-28T21:58:08+00:00
+9,alice,2025-03-11,2,current,07994ac37884,on,run-eb51f818,"[""No fresh, relevant coverage found for 'space' today (uncertain: not padded with unrelated items).""]",2026-10-28T21:58:08+00:00
+10,hana,2025-03-10,1,current,54788e738433,on,run-e386b3c8,"[""Source unavailable, cached articles used: tech: fetch_feed:tech failed after 3 attempts: simulated failure of fetch_feed:tech""]",2026-10-28T21:58:09+00:00

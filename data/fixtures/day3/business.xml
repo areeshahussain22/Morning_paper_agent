@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic business feed</title><link>https://example.org/business</link><description>Synthetic test fixture</description>
+<item><title>Retail sales rise 1 percent in February</title><link>https://example.org/business/b8</link><description>Retail sales rose 1 percent in February, driven by online shopping.</description><pubDate>Wed, 12 Mar 2025 07:30:00 GMT</pubDate></item>
+<item><title>Solar installer expands as renewable energy demand grows</title><link>https://example.org/business/b7</link><description>A solar installer plans to hire 300 staff as demand for renewable energy grows. Orders rose 25 percent in the last quarter.</description><pubDate>Tue, 11 Mar 2025 07:30:00 GMT</pubDate></item>
+</channel></rss>
